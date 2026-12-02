@@ -1,7 +1,6 @@
 streamlit
 pandas
-requests
-st-gsheets-connection
 google-cloud-bigquery
+google-auth
 pyarrow
 db-dtypes
